@@ -1,0 +1,7 @@
+# VS Code
+.vscode/
+
+# Windows temp
+Thumbs.db
+ehthumbs.db
+*.log
